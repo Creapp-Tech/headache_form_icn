@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronRight, ChevronLeft, Check, AlertCircle, Heart, Brain } from 'lucide-react';
+import { ChevronLeft, Check, Brain } from 'lucide-react';
 
 interface Option {
   text: string;
